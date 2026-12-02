@@ -1,0 +1,6 @@
+{
+  "name": "checkout availability",
+  "target": 99.9,
+  "window": "28d",
+  "sentence": "Checkout availability is 99.9 percent over 28 days."
+}
